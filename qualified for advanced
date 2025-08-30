@@ -1,0 +1,15 @@
+
+# ELIGIBILITY
+# input no of students
+# for all student input name and JEE score
+# if JEE score >= 93.3 then add name to a list JEEADVANCED
+# print final list
+
+n = int(input("Enter no of students"))
+JEEADVANCED=[]
+for count in range(n):
+    name=input("Enter name")
+    score=float(input("Enter JEE score"))
+    if score>93.3:
+        JEEADVANCED.append(name)
+print(JEEADVANCED)
